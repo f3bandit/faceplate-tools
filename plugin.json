@@ -1,0 +1,16 @@
+{
+  "name": "Faceplate Tools",
+  "author": "f3bandit",
+  "flags": [
+    "root"
+  ],
+  "api_version": 1,
+  "publish": {
+    "tags": [
+      "faceplate",
+      "hardware"
+    ],
+    "description": "System stats on the JSAUX Pixel Matrix faceplate, with flash-wear limits, and a dark panel when the Steam Machine sleeps or shuts down.",
+    "image": ""
+  }
+}
