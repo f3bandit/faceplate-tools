@@ -29,6 +29,9 @@
         "react",
         "react-dom"
       ]
+    },
+    "overrides": {
+      "@rollup/plugin-commonjs": "^29.1.2"
     }
   }
 }
